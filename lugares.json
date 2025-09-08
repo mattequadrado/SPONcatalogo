@@ -1,0 +1,149 @@
+[
+    {
+        "nome": "Parque Ibirapuera",
+        "bairro": "Vila Mariana",
+        "descricao": "Um dos maiores e mais famosos parques urbanos do Brasil e de São Paulo",
+        "imagem": "imagens/ibirapuera.png",
+        "metro":"Estação AACD Servidor (Linha 5 - Lilás)"
+    },
+
+    {
+        "nome":  "Itaú Cultural",
+        "bairro": "Bela Vista",
+        "descricao": "Prédio de vidro com exposições sobre a história do Brasil, programação teatral e outras exposições momentâneas que atualizam frequentemente",
+        "imagem": "imagens/itau.png",
+        "metro": "Estação Brigadeiro (Linha 2 - Verde)"
+    },
+
+    {
+        "nome": "Museu da Arte Contemporânea da Universidade de São Paulo (USP)",
+        "bairro": "Vila Mariana",
+        "descricao": "Museu construído em 1963 com exposições de arte moderna do início do século XX",
+        "imagem": "imagens/museuUSP.png",
+        "metro": "Estação AACD Servidor (Linha 5 - Lilás)"
+    },
+
+    {
+        "nome": "Museu Afro Brasil Emanoel Araujo (Parque Ibirapuera)",
+        "bairro": "Vila Mariana",
+        "descricao": "Localizado dentro do Parque Ibirapuera, é um museu etnográfico em um prédio projetado por Oscar Niemeyer, dedicado à diáspora africana no Brasil",
+        "imagem": "imagens/museuAfro.png",
+        "metro": "Estação Brigadeiro (Linha 2 - Verde)"
+    },
+
+    {
+        "nome": "Japan House São Paulo",
+        "bairro": "Bela Vista",
+        "descricao": "Uma iniciativa internacional para ampliar o conhecimento sobre o Japão na atualidade, localizado na Avenida Paulista desde 2017 como parte do itinerário turístico e cultural da cidade.",
+        "imagem": "imagens/japanHouse.png",
+        "metro": "Estação Brigadeiro (Linha 2 - Verde)"
+    },
+
+    {
+        "nome": "Centro Cultural Coreano no Brasil",
+        "bairro": "Bela Vista",
+        "descricao": "Conta com exposições artísticas coreanas, trabalhos manuais, aulas de dança, idioma, gastronomia e até Taekwondo.",
+        "imagem": "imagens/centroCoreano.png",
+        "metro": "Estação Brigadeiro (Linha 2 - Verde)"
+    },
+
+    {
+        "nome": "Livraria Martins Fontes Paulista",
+        "bairro": "Bela Vista",
+        "descricao": "Possui um acervo com mais de 150 mil títulos a pronta entrega e um café no local.",
+        "imagem": "imagens/livrariaMartins.png",
+        "metro": "Estação Brigadeiro (Linha 2 - Verde)"
+    },
+    {
+        "nome": "Casa das Rosas",
+        "bairro": "Bela Vista",
+        "descricao": "Mansão histórica com eventos elegantes, exposições culturais e um café no local",
+        "imagem": "imagens/casaRosas.png",
+        "metro": "Estação Brigadeiro (Linha 2 - Verde)"
+    },
+    {
+        "nome": "Centro Cultural Fiesp",
+        "bairro": "Bela Vista",
+        "descricao": "Programação artística variada apresentada em galeira de artes, espaço mezanino e auditório",
+        "imagem": "imagens/fiesp.png",
+        "metro": "Estação Trianon - Masp (Linha 2 - Verde)"
+    },
+    {
+        "nome": "Museu de Arte de São Paulo Assis Chateaubriand (MASP)",
+        "bairro": "Bela Vista",
+        "descricao": "Edifício icônico que abriga uma das mais importantes coleções de obras de arte renomadas da América Latina, com obras como as de Vincent Van Gogh e Monet",
+        "imagem": "imagens/masp.png",
+        "metro": "Estação Trianon - Masp (Linha 2 - Verde)"
+    },
+    {
+        "nome": "Instituto Moreira Salles - IMS Paulista",
+        "bairro": "Bela Vista",
+        "descricao": "Edifício com fachada de vidro, exibições fotográficas, biblioteca, café e mirante com vista para a Avenida Paulista",
+        "imagem": "imagens/ims.png",
+        "metro": "Estação Paulista-Pernambucanas (Linha 4 - Amarela)"
+    },
+    {
+        "nome": "Museu da Imagem e do Som (MIS)",
+        "bairro": "Jardim Europa",
+        "descricao": "Espaço multicultural destinado a coleta, preservação e registro do som e imagem da vida e costumes no país. Conta com exposições momentâneas",
+        "imagem": "imagens/mis.png",
+        "metro": "Estação Fradique Coutinho (Linha 4 - Amarela)"
+    },
+
+    {
+        "nome": "MuBE - Museu Brasileiro de Escultura e Ecologia",
+        "bairro": "Jardim Europa",
+        "descricao": "Espaço multicultural dedicado a esculturas brasileiras com um cinema e uma área de bistrô",
+        "imagem": "imagens/mube.png",
+        "metro": "Estação Fradique Coutinho (Linha 4 - Amarela)"
+    },
+    {
+        "nome": "Gato Pingado Cat Cafe",
+        "bairro": "Pinheiros",
+        "descricao": "Café com cardápio personalizado e espaço para interação com gatinhos que estão disponíveis para adoção",
+        "imagem": "imagens/gatoPingado.png",
+        "metro": "Estação Oscar Freire (Linha 4 - Amarela)"
+    },
+    {
+        "nome": "Mi&MO Gato Café",
+        "bairro": "Paraíso",
+        "descricao": "Uma cafeteria localizada numa casinha de 1944 com gatinhos que estão para adoção",
+        "imagem": "imagens/miemo.png",
+        "metro": "Estação Brigadeiro (Linha 2 - Verde)"
+    },
+    {
+        "nome": "Memorial da Resistência de São Paulo",
+        "bairro": "Santa Ifigênia",
+        "descricao": "Museu em um edifício histórico com exposições sobre o passado político de repressão e resistência da cidade de SP",
+        "imagem": "imagens/resistencia.png",
+        "metro": "Estação Julio Prestes (Linha 8 - Diamante)"
+    },
+    {
+        "nome": "Gatcha",
+        "bairro": "República",
+        "descricao": "Cat café especializado em matcha com gatinhos que estão para adoção",
+        "imagem": "imagens/gatcha.png",
+        "metro": "Estação Republica (Linha 3 - Vermelha)"
+    },
+    {
+        "nome": "Theatro Municipal de São Paulo",
+        "bairro": "República",
+        "descricao": "Fundado em 1911 com arquitetura renascentista e barroca do século XVII, apresenta óperas, concertos, balé e passeio agendado para conhecer o local",
+        "imagem": "imagens/theatro.png",
+        "metro": "Estação Anhangabau (Linha 3 - Vermelha)"
+    },
+    {
+        "nome": "Museu da Diversidade Sexual do Estado de São Paulo (MDS)",
+        "bairro": "República",
+        "descricao": "Localizado dentro do metrô República, é um museu que conta a história da diversidade sexual da população brasileira, suas vivências e problemas",
+        "imagem": "imagens/mds.png",
+        "metro": "Estação Republica (Linha 3 - Vermelha)"
+    },
+    {
+        "nome": "Galeria do Rock",
+        "bairro": "República",
+        "descricao": "Centro comercial e polo da cultura rock com lojas alternativas e pontos de encontro de tribos urbanas",
+        "imagem": "imagens/galeriaRock.png",
+        "metro": "Estação Anhangabau (Linha 3 - Vermelha)"
+    }
+]
